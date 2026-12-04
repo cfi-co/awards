@@ -15,7 +15,7 @@ historical_status: current_at_publication
 correction_status: none
 archive_policy: no_delete
 provenance_layer: github_versioned
-wayback_status: pending_check
+wayback_status: submitted_pending
 license: CFI-OAAL-1.0
 content_sha256: 6f5ba4f7812b8748b734701f732178b23234fa1544221a9e8c4eb7dd5ad2bed5
 canonical: 13774-liechtenstein-bankers-association-champion-of-responsible-banking-centre-develop.json
