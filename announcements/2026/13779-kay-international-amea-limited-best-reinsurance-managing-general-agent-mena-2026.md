@@ -15,7 +15,9 @@ historical_status: current_at_publication
 correction_status: none
 archive_policy: no_delete
 provenance_layer: github_versioned
-wayback_status: submitted_pending
+wayback_status: archived
+wayback_first_snapshot: 20261207033007
+wayback_snapshot_url: "http://web.archive.org/web/20261207033007/https://cfi.co/awards/middle-east/2026/kay-international-amea-limited-best-reinsurance-managing-general-agent-mena-2026/"
 license: CFI-OAAL-1.0
 content_sha256: d5701da5646bedddb86975c58edcafd0c501c650d08d82ff9a6d676ded4cb7d3
 canonical: 13779-kay-international-amea-limited-best-reinsurance-managing-general-agent-mena-2026.json
