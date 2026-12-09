@@ -15,7 +15,7 @@ historical_status: current_at_publication
 correction_status: none
 archive_policy: no_delete
 provenance_layer: github_versioned
-wayback_status: pending_check
+wayback_status: submitted_pending
 license: CFI-OAAL-1.0
 content_sha256: 37be537e0c45e35d9b9f62242d3d01d0e827faa37de276eb573868890f6e815c
 canonical: 13784-liquide-finance-most-innovative-commodity-trading-finance-solutions-team-europe-.json
