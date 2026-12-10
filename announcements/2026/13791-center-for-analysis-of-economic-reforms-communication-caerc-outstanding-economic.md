@@ -15,7 +15,7 @@ historical_status: current_at_publication
 correction_status: none
 archive_policy: no_delete
 provenance_layer: github_versioned
-wayback_status: pending_check
+wayback_status: submitted_pending
 license: CFI-OAAL-1.0
 content_sha256: ab9f0e4a72532dd93f620c6fae6bb3579cc1f6df2098108066c3b2b14a47919a
 canonical: 13791-center-for-analysis-of-economic-reforms-communication-caerc-outstanding-economic.json
