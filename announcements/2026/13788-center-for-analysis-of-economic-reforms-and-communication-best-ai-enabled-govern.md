@@ -15,7 +15,7 @@ historical_status: current_at_publication
 correction_status: none
 archive_policy: no_delete
 provenance_layer: github_versioned
-wayback_status: pending_check
+wayback_status: not_found
 license: CFI-OAAL-1.0
 content_sha256: eb3b2b99a2efb09fc92ce69d279d01d7b45b478e604a409cb2dd5a68238dd311
 canonical: 13788-center-for-analysis-of-economic-reforms-and-communication-best-ai-enabled-govern.json
