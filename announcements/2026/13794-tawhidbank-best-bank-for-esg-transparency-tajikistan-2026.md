@@ -15,7 +15,9 @@ historical_status: current_at_publication
 correction_status: none
 archive_policy: no_delete
 provenance_layer: github_versioned
-wayback_status: submitted_pending
+wayback_status: archived
+wayback_first_snapshot: 20261210033107
+wayback_snapshot_url: "http://web.archive.org/web/20261210033107/https://cfi.co/awards/banking/2026/tawhidbank-best-bank-for-esg-transparency-tajikistan-2026/"
 license: CFI-OAAL-1.0
 content_sha256: 551baac35b7e33156f0561ec3f7046f2187f0912f1c09e2a241de84c0bae8a38
 canonical: 13794-tawhidbank-best-bank-for-esg-transparency-tajikistan-2026.json
