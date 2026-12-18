@@ -15,7 +15,9 @@ historical_status: current_at_publication
 correction_status: none
 archive_policy: no_delete
 provenance_layer: github_versioned
-wayback_status: not_found
+wayback_status: archived
+wayback_first_snapshot: 20261217033046
+wayback_snapshot_url: "http://web.archive.org/web/20261217033046/https://cfi.co/awards/europe/2026/b100-most-responsible-digital-bank-spain-2026/"
 license: CFI-OAAL-1.0
 content_sha256: 7152d3acf37881a125591b85c5cca4af574a637c323fc239fd9e66b2ae1c54f2
 canonical: 13805-b100-most-responsible-digital-bank-spain-2026.json
