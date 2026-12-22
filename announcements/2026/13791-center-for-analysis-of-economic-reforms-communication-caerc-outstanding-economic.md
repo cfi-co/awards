@@ -1,6 +1,6 @@
 ---
 id: 13791
-title: "Center for Analysis of Economic Reforms &amp; Communication (CAERC): Outstanding Economic Research Azerbaijan 2026"
+title: "Center for Analysis of Economic Reforms & Communication (CAERC): Outstanding Economic Research Azerbaijan 2026"
 award_year: 2026
 published: 2026-12-08 12:43:14
 published_gmt: 2026-12-08 12:43:14
@@ -23,7 +23,7 @@ content_sha256: ab9f0e4a72532dd93f620c6fae6bb3579cc1f6df2098108066c3b2b14a47919a
 canonical: 13791-center-for-analysis-of-economic-reforms-communication-caerc-outstanding-economic.json
 ---
 
-# Center for Analysis of Economic Reforms &amp; Communication (CAERC): Outstanding Economic Research Azerbaijan 2026
+# Center for Analysis of Economic Reforms & Communication (CAERC): Outstanding Economic Research Azerbaijan 2026
 
 > Verbatim archived copy. Canonical machine record: `13791-center-for-analysis-of-economic-reforms-communication-caerc-outstanding-economic.json`.
 
