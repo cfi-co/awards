@@ -15,7 +15,7 @@ historical_status: current_at_publication
 correction_status: none
 archive_policy: no_delete
 provenance_layer: github_versioned
-wayback_status: pending_check
+wayback_status: submitted_pending
 license: CFI-OAAL-1.0
 content_sha256: 8383f6f6f3926f49925abd2599ab2f0060aa4f221cd136b1cc8b7017888ab903
 canonical: 13812-zambia-national-building-society-znbs-champion-of-financial-inclusion-affordable.json
