@@ -15,7 +15,9 @@ historical_status: current_at_publication
 correction_status: none
 archive_policy: no_delete
 provenance_layer: github_versioned
-wayback_status: submitted_pending
+wayback_status: archived
+wayback_first_snapshot: 20261223033013
+wayback_snapshot_url: "http://web.archive.org/web/20261223033013/https://cfi.co/awards/africa/2026/zambia-national-building-society-znbs-champion-of-financial-inclusion-affordable-housing-africa-2026/"
 license: CFI-OAAL-1.0
 content_sha256: 8383f6f6f3926f49925abd2599ab2f0060aa4f221cd136b1cc8b7017888ab903
 canonical: 13812-zambia-national-building-society-znbs-champion-of-financial-inclusion-affordable.json
